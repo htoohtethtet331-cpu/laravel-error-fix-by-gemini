@@ -1,0 +1,67 @@
+.pagination,
+nav[role="navigation"] {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+    padding: 0;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagination li {
+    display: inline-block;
+}
+
+/* Base styles for pagination links */
+.pagination a,
+.pagination span,
+nav[role="navigation"] a,
+nav[role="navigation"] span.relative.inline-flex {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    background-color: white;
+}
+
+/* Hover effect */
+.pagination a:hover,
+nav[role="navigation"] a:hover {
+    background-color: #f0f0f0;
+}
+
+/* Active page styling */
+.pagination .active span,
+nav[role="navigation"] span[aria-current="page"]>span {
+    background-color: #3490dc;
+    color: white;
+    border-color: #3490dc;
+}
+
+/* Disabled styling */
+.pagination .disabled span {
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+/* Fix for Laravel default Tailwind pagination SVG dimensions */
+.w-5 {
+    width: 20px;
+}
+
+.h-5 {
+    height: 20px;
+}
+
+nav[role="navigation"] svg {
+    width: 20px;
+    height: 20px;
+}
+
+nav[role="navigation"] p {
+    margin: 0 15px;
+    color: #666;
+}

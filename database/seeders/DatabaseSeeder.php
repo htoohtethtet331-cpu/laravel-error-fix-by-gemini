@@ -15,15 +15,23 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        $this->call([
-        PostSeeder::class,
-    ]);
-    
-        User::factory(10)->create();
+        // Create 50 sample users for pagination learning
+        User::factory(50)->create();
+
+        // Create some specific test users
+        User::factory()->create([
+            'name' => 'John Doe',
+            'email' => 'john@example.com',
+        ]);
 
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'name' => 'Jane Smith',
+            'email' => 'jane@example.com',
+        ]);
+
+        User::factory()->create([
+            'name' => 'Bob Johnson',
+            'email' => 'bob@example.com',
         ]);
     }
     
